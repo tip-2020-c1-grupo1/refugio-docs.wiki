@@ -10,4 +10,5 @@ Simplificar el manejo de información relacionada a animales miembros del refugi
 
 ## ¿Cómo instalo el entorno?
 
-## [Ir a Trello](https://trello.com/b/PurtKfT0/tip-refugio)
+## Ir a Trello
+[Trello](https://trello.com/b/PurtKfT0/tip-refugio)
