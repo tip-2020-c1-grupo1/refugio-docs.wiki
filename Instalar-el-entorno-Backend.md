@@ -7,11 +7,11 @@
 
 1. En la consola ejecutar el siguiente comando para instalar virtualenv
 
-```$ python -m pip install virtualenv```
+`$ python -m pip install virtualenv`
 
 2. Clonar el repositorio
 
-```$ git clone https://github.com/tip-2020-c1-grupo1/refugio-backend.git```
+`$ git clone https://github.com/tip-2020-c1-grupo1/refugio-backend.git`
 
 3. Entrar a la carpeta del repositorio y crear el entorno virtual
 
@@ -21,7 +21,7 @@
 
 4. Instalar las dependencias con pip
 
-```$ pip install -r requirements.txt```
+`$ pip install -r requirements.txt`
 
 
 
