@@ -25,7 +25,19 @@
 
 `$ pip install -r requirements.txt`
 
+5. Ejecutar migraciones
 
+`$ python manage.py makemigrations`
+
+`$ python manage.py migrate`
+
+`$ python manage.py createsuperuser`
+
+## Levantar el servidor
+
+`$ python manage.py runserver --settings=project.settings_sqlite`
+
+Entrar con el browser a la siguiente URL [http://localhost:8000/api/users/](http://localhost:8000/api/users/) o hacer un request GET con cualquier REST Client.
 
 
 
