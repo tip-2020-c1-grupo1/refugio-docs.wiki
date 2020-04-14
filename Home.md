@@ -9,6 +9,7 @@ Aportar al cuidado animal y medioambiental en búsqueda de un mejor entorno para
 Simplificar el manejo de información relacionada a animales miembros del refugio asi como también las interacciones con terceros tales como adoptantes o colaboradores.
 
 ## ¿Cómo instalo el entorno?
+[Instalar el entorno](https://github.com/tip-2020-c1-grupo1/refugio-docs/wiki/Instalar-el-entorno)
 
 ## Ir a Trello
 [Trello](https://trello.com/b/PurtKfT0/tip-refugio)
