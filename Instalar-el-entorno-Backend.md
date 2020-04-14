@@ -16,7 +16,9 @@
 3. Entrar a la carpeta del repositorio y crear el entorno virtual
 
 `$ cd tip-2020-c1-grupo1`
+
 `$ virtualenv  env -p python3`
+
 `$ source env/bin/activate`
 
 4. Instalar las dependencias con pip
