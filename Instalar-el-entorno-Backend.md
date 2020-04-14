@@ -5,5 +5,7 @@
 
 ## Instalación
 
+En la consola ejecutar el siguiente comando para instalar virtualenv
+
 ```python -m pip install virtualenv```
 
