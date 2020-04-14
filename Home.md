@@ -7,3 +7,7 @@ Aportar al cuidado animal y medioambiental en búsqueda de un mejor entorno para
 ## Objetivo
 
 Simplificar el manejo de información relacionada a animales miembros del refugio asi como también las interacciones con terceros tales como adoptantes o colaboradores.
+
+## ¿Cómo instalo el entorno?
+
+## [Ir a Trello](https://trello.com/b/PurtKfT0/tip-refugio)
