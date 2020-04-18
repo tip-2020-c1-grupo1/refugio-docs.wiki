@@ -9,7 +9,7 @@
 
 `$ python -m pip install virtualenv`
 
-2. Clonar el repositorio
+2. Clonar el [repositorio backend](https://github.com/tip-2020-c1-grupo1/refugio-backend)
 
 `$ git clone https://github.com/tip-2020-c1-grupo1/refugio-backend.git`
 
