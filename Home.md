@@ -11,5 +11,5 @@ Simplificar el manejo de información relacionada a animales miembros del refugi
 ## ¿Cómo instalo el entorno?
 [Instalar el entorno](https://github.com/tip-2020-c1-grupo1/refugio-docs/wiki/Instalar-el-entorno)
 
-## Ir a Trello
+## Dashboard de user stories
 [Trello](https://trello.com/b/PurtKfT0/tip-refugio)
