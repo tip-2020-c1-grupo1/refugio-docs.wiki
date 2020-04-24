@@ -1,3 +1,1 @@
-La prueba de concepto del refugio consiste en una pantalla donde se muestran animales efectuando una búsqueda por criterios.
-El filtro puede ser por nombre del animal.
-
+Armar un script de perros en adopción para cargar en la base. Mostrar un frontend donde se pueda filtrar perros por algún criterio y mostrar esa lista con los perros, preferentemente una foto. BONUS: Login, pero en principio no.
