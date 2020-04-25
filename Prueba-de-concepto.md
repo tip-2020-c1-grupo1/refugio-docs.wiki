@@ -3,7 +3,7 @@
 
 ## Diagrama de arquitectura
 
-![Diagrama](tipPOC.jpg)
+![Diagrama](https://github.com/tip-2020-c1-grupo1/refugio-docs/blob/master/tipPOC.jpg)
 
 ## **Backend**
 
