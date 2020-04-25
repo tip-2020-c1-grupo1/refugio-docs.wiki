@@ -1,3 +1,7 @@
+0. ## Caso de uso Prueba de concepto
+* El usuario entra a la aplicación y ve un listado de animales paginado
+* El usuario hace uso del buscador usando los filtros y sólo se muestran los animales que aplican a la búsqueda.
+
 1. ## Un usuario hace login en la aplicación
 _Precondición: Anteriormente el usuario completó satisfactoriamente el proceso de **registro**_
 * Un usuario entra a la aplicación por primera vez y es redirigido a la pantalla principal
