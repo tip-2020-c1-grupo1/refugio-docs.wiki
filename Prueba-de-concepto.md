@@ -38,6 +38,7 @@ Dispone de una grilla de AnimalCard , un buscador en AnimalToolbar y un objeto p
 De los componentes que componen a AnimalList es el que muestra la información del Animal
 
 - AnimalToolbar.js
-Muestra un buscador para filtrar resultados y un multiselect de opciones para la busqueda por campo
+Muestra un buscador para filtrar resultados y un multiselect de opciones para la búsqueda por campo
 
-
+- AnimalPagination
+Te permite seleccionar la pagina correspondiente para ir a buscar elementos al backend por medio de AnimalsApi
