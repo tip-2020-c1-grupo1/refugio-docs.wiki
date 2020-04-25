@@ -17,7 +17,7 @@ Las mencionadas clases son subclases de Model, una clase que forma parte del mó
 - views.py >> AnimalViewSet
 - views.py >> ImageAnimalViewSet
 
-Los ViewSet forman parte de lo que sería el 'la capa de servicio'. Es el intermediario entre el router (quien hace las veces de 'Controller') y la capa de persistencia. Acompañados de los ViewSets están los Serializers que sirven para especificar como se debe representar el objeto de dominio en este caso en formato json.
+Los ViewSet forman parte de lo que sería el 'la capa de servicio'. Es el intermediario entre el router (quien hace las veces de 'Controller') y la capa de persistencia. Acompañados de los ViewSets están los Serializers que sirven para especificar como se debe representar el objeto de dominio en este caso en formato json. Usa como colaborador a AnimalManager
 
 - managers.py >> AnimalManager
 
@@ -28,11 +28,16 @@ Esta clase está al nivel de capa de persistencia, es la encargada de realizar l
 Los componentes principales del frontend son:
 
 - AnimalsApi.js
-
+Aqui se encuentran las promises de axios correspoondientes a la API de Animales necesarias para utilizar en AnimalList y sus colaboradores
 
 
 - AnimalList.js
-- AnimalCard.js
+Dispone de una grilla de AnimalCard , un buscador en AnimalToolbar y un objeto para manejar el paginado en AnimalPagination.
 
+- AnimalCard.js
+De los componentes que componen a AnimalList es el que muestra la información del Animal
+
+- AnimalToolbar.js
+Muestra un buscador para filtrar resultados y un multiselect de opciones para la busqueda por campo
 
 
