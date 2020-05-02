@@ -6,6 +6,10 @@
 
 # Entrega 1
 
+Diagrama entrega 1:
+
+![Diagrama casos de uso entrega 1](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/DiagramaCasosDeUsoEntrega1.png)
+
 1. ## Un usuario hace login en la aplicación
 * El usuario entra a la aplicación y apreta el botón de login
 * Al estar logueado puede ver un nuevo botón para acceder a su perfil
