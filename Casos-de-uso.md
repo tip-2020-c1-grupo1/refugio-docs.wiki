@@ -17,17 +17,6 @@
 3. ## Un usuario ve información detallada de un animal
 * El usuario entra a la aplicación y clickea el botón 'Ver detalles' de cualquier animal y puede ver información detallada del animal
 
-4. ## Un administrador agrega un animal
+4. ## Administrador y backoffice
 * Un administrador entra al backoffice y se loguea
-* Apreta el botón '+ Añadir'
-* Completa todos los campos y al apretar el botón guardar agrega un animal nuevo.
-
-5. ## Un administrador modifica un animal
-* Un administrador entra al backoffice y se loguea
-* Apreta el botón 'Modificar' y elige el animal a modificar
-* Modifica los campos necesarios y al apretar el botón GRABAR se guardan las modificaciones.
-
-6. ## Un administrador elimina un animal
-* Un administrador entra al backoffice y se loguea
-* Apreta el botón 'Modificar' y clickea en el nombre de algún animal
-* Apreta el botón 'Eliminar' y borra el animal seleccionado
+* El administrador puede efectuar acciones como agregar, modificar, borrar tanto animales, usuarios y permisos
