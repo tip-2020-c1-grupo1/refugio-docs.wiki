@@ -33,6 +33,10 @@
 
 `$ python manage.py createsuperuser`
 
+6. Popular la base de datos desde un archivo
+
+`$ python manage.py loaddata fixture/rest_api.json`
+
 ## Levantar el servidor
 
 `$ python manage.py runserver --settings=project.settings_sqlite`
