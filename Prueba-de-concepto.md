@@ -42,3 +42,7 @@ Muestra un buscador para filtrar resultados y un multiselect de opciones para la
 
 - AnimalPagination
 Te permite seleccionar la pagina correspondiente para ir a buscar elementos al backend por medio de AnimalsApi
+
+0. ## Caso de uso Prueba de concepto
+* El usuario entra a la aplicación y ve un listado de animales paginado
+* El usuario hace uso del buscador usando los filtros y sólo se muestran los animales que aplican a la búsqueda.
