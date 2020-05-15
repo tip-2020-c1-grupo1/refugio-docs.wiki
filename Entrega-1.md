@@ -2,7 +2,7 @@
 
 ![Diagrama casos de uso entrega 1](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/DiagramaCasosDeUsoEntrega1.png)
 
-1. ## Un usuario logueado edita su perfil
+1. ## Un usuario edita su perfil
 * El usuario apreta el botón perfil
 * Edita ciertos campos y guarda los cambios.
 
