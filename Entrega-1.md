@@ -1,6 +1,6 @@
 # Casos de uso
 
-![Diagrama casos de uso entrega 1](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/DiagramaCasosDeUsoEntrega1.png)
+![Diagrama casos de uso entrega 1](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/DiagramaCasosDeUsoEntrega1V2.png)
 
 1. ## Un usuario edita su perfil
 * El usuario apreta el botón perfil
