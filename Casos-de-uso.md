@@ -10,17 +10,36 @@ Diagrama entrega 1:
 
 ![Diagrama casos de uso entrega 1](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/DiagramaCasosDeUsoEntrega1.png)
 
-1. ## Un usuario hace login en la aplicación
-* El usuario entra a la aplicación y apreta el botón de login
-* Al estar logueado puede ver un nuevo botón para acceder a su perfil
-
-2. ## Un usuario logueado edita su perfil
+1. ## Un usuario edita su perfil
 * El usuario apreta el botón perfil
-* Edita ciertos campos y al apretar el botón guardar efectúa la modificación.
+* Edita ciertos campos y guarda los cambios.
 
-3. ## Un usuario ve información detallada de un animal
+2. ## Un usuario ve información detallada de un animal
 * El usuario entra a la aplicación y clickea el botón 'Ver detalles' de cualquier animal y puede ver información detallada del animal
 
-4. ## Administrador y backoffice
-* Un administrador entra al backoffice y se loguea
-* El administrador puede efectuar acciones como agregar, modificar, borrar tanto animales, usuarios y permisos
+3. ## Administrador agrega animales
+* El administrador agrega un animal al sistema
+
+4. ## Administrador edita animales
+* El administrador modifica la información de un animal
+
+5. ## Administrador borra animales
+* El administrador elimina un animal
+
+6. ## Administrador agrega un usuario
+* El administrador agrega un usuario al sistema
+
+7. ## Administrador edita un usuario
+* El administrador modifica la información de un usuario
+
+8. ## Administrador borra un usuario
+* El administrador elimina un usuario
+
+9. ## Administrador agrega permisos
+* El administrador agrega permisos a un usuario
+
+10. ## Administrador edita premisos
+* El administrador modifica los permisos de un usuario
+
+11. ## Administrador quita permisos
+* El administrador quita permisos a un usuario
