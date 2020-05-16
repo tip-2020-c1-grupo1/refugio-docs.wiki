@@ -1,5 +1,7 @@
 # Casos de uso
 
+![Diagrama casos de uso entrega 2](https://github.com/tip-2020-c1-grupo1/refugio-docs/blob/master/Entregas/Entrega%202/DiagramaCasosDeUsoEntrega2.png?raw=true)
+
 1. ## Un usuario ve el seguimiento de un animal
 
 Con esta funcionalidad el usuario puede visualizar todos los eventos registrados de la vida de un animal en forma de línea de tiempo.
