@@ -22,3 +22,9 @@ Con esta funcionalidad el usuario puede realizar la búsqueda, por ejemplo sólo
 
 * El usuario selecciona filtros basados en estado adoptivo
 * El usuario busca animales filtrados
+
+4. ## Un administrador resuelve una solicitud de adopción
+
+Con esta funcionalidad el administrador puede dar diferentes tipos de estado a la solicitud de adopción generada por un potencial adoptante
+
+* Un admin entra al backoffice y da una reoslución a la solicitud
