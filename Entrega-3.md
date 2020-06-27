@@ -1,4 +1,4 @@
-![Diagrama casos de uso entrega 3](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/Entregas/Entrega%203/CasosUso3.png)
+![Diagrama casos de uso entrega 3](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/Entregas/Entrega%203/casosDeUso3.png)
 
 1. ## Un usuario dona dinero al refugio
 
