@@ -1,1 +1,1 @@
-![Entrega4](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/Entregas/Entrega%204/DiagramaCasosDeUsoEntrega4.png)-
+![Entrega4](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/Entregas/Entrega%204/DiagramaCasosDeUsoEntrega4fixed.png)-
