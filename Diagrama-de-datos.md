@@ -1,0 +1,1 @@
+![Diagrama de datos](https://raw.githubusercontent.com/tip-2020-c1-grupo1/refugio-docs/master/Imagenes/diagramaDeDatos.png)
